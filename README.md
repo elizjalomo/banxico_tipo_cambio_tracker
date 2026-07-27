@@ -12,7 +12,7 @@ Dashboard interactivo que extrae, limpia, analiza y visualiza el histórico del 
 
 ## Vista previa
 
-*(Aquí va una captura del dashboard — la agregamos en el siguiente paso)*
+[Dashboard preview](screenshot/dashboard.png)
 
 ## Tecnologías
 
@@ -30,3 +30,6 @@ banxico_tipo_cambio_tracker/
 ├── datos/
 │ └── historico.csv # Histórico guardado localmente
 └── requirements.txt
+
+## Demo
+[Ver dashboard en vivo](https://banxico-tipo-cambio.streamlit.app)
