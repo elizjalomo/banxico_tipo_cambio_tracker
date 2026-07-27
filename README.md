@@ -1,9 +1,32 @@
-# Tipo de Cambio Peso-Dólar (Banxico)
+# Tipo de Cambio Peso-Dólar 
 
-Dashboard interactivo que extrae, analiza y visualiza el tipo de cambio Peso-Dólar usando el API SIE de Banco de México.
+Dashboard interactivo que extrae, limpia, analiza y visualiza el histórico del tipo de cambio Peso-Dólar, usando datos en tiempo real del API SIE de Banco de México (Banxico).
 
-## Cómo correrlo
-1. `pip install -r requirements.txt`
-2. Crear un archivo `.env` con `BANXICO_TOKEN=tu_token`
-3. `python extraer_datos.py`
-4. `streamlit run app.py`
+## ¿Qué hace este proyecto?
+
+- Extrae datos históricos del tipo de cambio directamente del API oficial de Banxico
+- Limpia y estructura los datos con pandas (fechas, valores numéricos)
+- Calcula variación diaria, promedio móvil de 30 días y volatilidad anual
+- Identifica los días de mayor variación en el periodo
+- Presenta todo en un dashboard interactivo con Streamlit
+
+## Vista previa
+
+*(Aquí va una captura del dashboard — la agregamos en el siguiente paso)*
+
+## Tecnologías
+
+- **Python** — lenguaje principal
+- **pandas** — limpieza y análisis de datos
+- **requests** — consumo del API de Banxico
+- **plotly** — visualización interactiva
+- **streamlit** — dashboard web
+
+## Estructura del proyecto
+banxico_tipo_cambio_tracker/
+├── extraer_datos.py # Extrae y limpia los datos del API
+├── analisis.py # Análisis exploratorio (variación, volatilidad)
+├── app.py # Dashboard de Streamlit
+├── datos/
+│ └── historico.csv # Histórico guardado localmente
+└── requirements.txt
